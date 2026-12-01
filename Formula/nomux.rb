@@ -4,32 +4,32 @@ class Nomux < Formula
   license any_of: ["MIT", "Apache-2.0"]
 
   bottle do
-    root_url "https://github.com/nomux-sh/homebrew-tap/releases/download/nomux-0.6.0"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "34b4b22f9997a4db80b353e369d1b462a5aa3a15a92edb2546ab00509b30c5e1"
-    sha256 cellar: :any_skip_relocation, big_sur:       "267c92fb24c1aed1a9c9f2f97cb83a629ce13fd06b8b0b28ec090af6a6ae6068"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "45f02336134cca25e8caeda06e8414a84f1b926e666b8a34db83db19cd30b2bf"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "d8629a026dbacf3af3846753a7fc63086ebe47107d574c31c5024661f02a752a"
+    root_url "https://github.com/nomux-sh/homebrew-tap/releases/download/nomux-0.7.0"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "7a51959431aba885f8a4f67f7a3ef313e099954e2792b1be99cbfe3ffbcbc2a6"
+    sha256 cellar: :any_skip_relocation, big_sur:       "343757f5d455a9a4608253a6b74da61693bf83e95894ab583a6a28f7742021af"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "0a6cd0769d23628dfc7af73039c5f40993079a34c3a3f5170ceacb7b8e08b618"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ae40c867f98821423cff0cc2f74a3737dbea37d9d2957c4d87e826bd1795044e"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/nomux-sh/nomux/releases/download/v0.6.0/nomux-0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "23f3443fdb061d45188b23ffe618df744ad431ad81127c064f27562d62bcf1fd"
+      url "https://github.com/nomux-sh/nomux/releases/download/v0.7.0/nomux-0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1696bec7d8115f27cd18e915054eb2af858edec726468b856750518c467f3d3a"
     end
     on_intel do
-      url "https://github.com/nomux-sh/nomux/releases/download/v0.6.0/nomux-0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "49813a6d7ce4a9f198dbc449f37e577b50e32d4cba2e503619c6d0ee8e9d9187"
+      url "https://github.com/nomux-sh/nomux/releases/download/v0.7.0/nomux-0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "89d96ac74eeb9d347dc339a1e86d1ede9a30521bab89c63c7f12ce291c0233a3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nomux-sh/nomux/releases/download/v0.6.0/nomux-0.6.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9a312fc1ddbfebfc6091cc91505ba32d0ddc8341cf6038a70910999140252648"
+      url "https://github.com/nomux-sh/nomux/releases/download/v0.7.0/nomux-0.7.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cd1f5c3d621ae44728180b243b723ecfa9321f9bbc3abd55aba2c8a941e639e3"
     end
     on_intel do
-      url "https://github.com/nomux-sh/nomux/releases/download/v0.6.0/nomux-0.6.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "086c96c8b662ca6ad0af7926efd1a6b5b109267d3685e3553ef088cbd3647d9d"
+      url "https://github.com/nomux-sh/nomux/releases/download/v0.7.0/nomux-0.7.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3f5d00361138b2d31c117846f8deef6bd4b6ba48bce7386f8bc5ae68755e8415"
     end
   end
 
